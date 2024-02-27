@@ -20,6 +20,6 @@ These are the steps that you need to follow to Add users to Github Repository.
 - The user will receive an email notification.
 - Once they accept, they'll have access to your repository.
 
-By following these steps, you can easily expand your GitHub team and streamline collaboration on your projects.
+By following these steps, you can easily expand your GitHub team and collaborate on your projects.
 
 [Back](https://github.com/lk-gov-health-hiu/fmis/wiki)

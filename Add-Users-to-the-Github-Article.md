@@ -22,4 +22,4 @@ These are the steps that you need to follow to Add users to Github Repository.
 
 By following these steps, you can easily expand your GitHub team and collaborate on your projects.
 
-[Back](https://github.com/lk-gov-health-hiu/fmis/wiki)
+[Back](https://github.com/lk-gov-health-hiu/fmis/wiki/Developer-Documents)

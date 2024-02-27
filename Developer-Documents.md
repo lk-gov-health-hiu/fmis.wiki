@@ -12,7 +12,7 @@ Developer Documents
 
 [How to add a user to ubuntu?](https://github.com/lk-gov-health-hiu/fmis/wiki/How-to-add-a-user-to-ubuntu%3F)
 
-[how to add a super user to ubuntu?]()
+[how to add a super user to ubuntu?](https://github.com/lk-gov-health-hiu/fmis/wiki/How-to-add-a-super-user-to-ubuntu)
 
 
 [Back](https://github.com/lk-gov-health-hiu/fmis/wiki)

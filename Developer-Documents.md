@@ -8,5 +8,7 @@ Developer Documents
 
 [What is ssh?](https://github.com/lk-gov-health-hiu/fmis/wiki/What-is-SSH%3F)
 
+[What is Putty?]()
+
 
 [Back](https://github.com/lk-gov-health-hiu/fmis/wiki)

@@ -6,7 +6,7 @@ Developer Documents
 
 [Article for how to create a wiki page](https://github.com/lk-gov-health-hiu/fmis/wiki/How-to-create-a-wiki-page)
 
-[What is ssh?](https://github.com/lk-gov-health-hiu/fmis/wiki/_new)
+[What is ssh?](https://github.com/lk-gov-health-hiu/fmis/wiki/What-is-SSH%3F)
 
 
 [Back](https://github.com/lk-gov-health-hiu/fmis/wiki)

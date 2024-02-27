@@ -1,0 +1,3 @@
+PuTTY is a free and open-source terminal emulator, serial console, and network file transfer application. It supports several network protocols, including SSH, Telnet, SCP, and SFTP. PuTTY is widely used on Windows operating systems to establish secure shell connections to remote computers or network devices. It provides a simple and straightforward interface for managing remote systems, executing commands, and transferring files securely over networks.
+
+[Back](https://github.com/lk-gov-health-hiu/fmis/wiki/Developer-Documents)

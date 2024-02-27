@@ -10,7 +10,7 @@ Developer Documents
 
 [What is Putty?](https://github.com/lk-gov-health-hiu/fmis/wiki/What-is-Putty%3F)
 
-[How to add a user to ubuntu?]()
+[How to add a user to ubuntu?](https://github.com/lk-gov-health-hiu/fmis/wiki/_new)
 
 
 [Back](https://github.com/lk-gov-health-hiu/fmis/wiki)

@@ -12,7 +12,7 @@ These are the steps that you need to follow to Add users to Github Repository.
 
 - Click on "Add people" or "Invite a collaborator."
 - Type the GitHub username of the person you want to add.
-- Choose their permission level (e.g., read-only, read/write, admin).
+- Choose their permission level (read-only, read/write, admin).
 - Click "Add" or "Invite" to send the invitation.
 
 4. Confirmation

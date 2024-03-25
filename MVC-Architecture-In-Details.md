@@ -24,18 +24,23 @@ In the MVC architecture, the Controller layer receives user requests from the Vi
 Frequently asked questions related to MVC Architecture in Java:
 
 **Q1. What is the main purpose of MVC architecture in Java?**
+
 The MVC architecture aims to separate concerns and promote modularity in Java applications. It helps in organizing code, maintaining separation between data, presentation, and logic, and improving overall code quality and maintainability.
 
 **Q2. How does MVC enhance code reusability?**
+
 MVC allows for code reuse by decoupling the Model, View, and Controller components. The Model can be reused across different views, and multiple views can be created for a single model. This separation enables developers to reuse components in different contexts, reducing code duplication and enhancing efficiency.
 
 **Q3. How does MVC promote testability?**
+
 MVC facilitates unit testing by providing clear separation of concerns. Each component can be tested independently, making it easier to verify their functionality and detect issues. Testability is enhanced due to the modularity and well-defined responsibilities of the Model, View, and Controller.
 
 **Q4. Can multiple views be associated with a single model in MVC?**
+
 Yes, in MVC, multiple views can be associated with a single model. This allows for different ways of presenting the same underlying data to users. Each view can cater to specific user interface requirements or target different devices or platforms.
 
 **Q5. Does MVC restrict the choice of technologies in Java development?**
+
 No, MVC is a design pattern that can be implemented using various technologies and frameworks in Java development. The choice of technologies depends on the specific requirements of the application and the available tools and frameworks in the Java ecosystem.
 
 

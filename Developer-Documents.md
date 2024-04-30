@@ -14,5 +14,7 @@ Developer Documents
 
 [how to add a super user to ubuntu?](https://github.com/lk-gov-health-hiu/fmis/wiki/How-to-add-a-super-user-to-ubuntu)
 
+[What is JPA?](https://github.com/lk-gov-health-hiu/fmis/wiki/What-is-JPA%3F-(-Java-Persistence-API))
+
 
 [Back](https://github.com/lk-gov-health-hiu/fmis/wiki)

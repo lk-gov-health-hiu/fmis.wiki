@@ -20,4 +20,6 @@ Developer Documents
 
 [What is ORM](https://github.com/lk-gov-health-hiu/fmis/wiki/ORM-(Object-Relational-Mapping))
 
+[What is JSF](https://github.com/lk-gov-health-hiu/fmis/wiki/JSF-(Java-Server-Faces))
+
 [Back](https://github.com/lk-gov-health-hiu/fmis/wiki)

@@ -2,5 +2,5 @@ JPA stands for Java Persistence API. It's a Java specification for managing rela
 
 
 
-[Back](https://github.com/lk-gov-health-hiu/fmis/wiki)
+[Back](https://github.com/lk-gov-health-hiu/fmis/wiki/Developer-Documents)
 

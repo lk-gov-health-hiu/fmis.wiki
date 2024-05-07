@@ -37,5 +37,7 @@ Developer Documents
 
 [JSF annotations ](https://github.com/lk-gov-health-hiu/fmis/wiki/JSF-Annotations )
 
+[Contexts-and-Dependency-Injection-(CDI)](https://github.com/lk-gov-health-hiu/fmis/wiki/Contexts-and-Dependency-Injection-(CDI))
+
 
 [Back](https://github.com/lk-gov-health-hiu/fmis/wiki)

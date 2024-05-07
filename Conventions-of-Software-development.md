@@ -12,5 +12,6 @@ Conventions for organizing files and directories within a project. This may incl
 Consistent formatting of code for readability and maintainability. This may include indentation styles, spacing, line length limits, and placement of braces and parentheses.
 Version Control Practices: Conventions for using version control systems such as Git, including branching strategies, commit message formats, and repository structure.
 
-##  Documentation Conventions: Guidelines for documenting code, such as documenting function parameters, return values, and usage examples. This may include using specific documentation formats like Javadoc for Java or Sphinx for Python.
+##  Documentation Conventions: 
+Guidelines for documenting code, such as documenting function parameters, return values, and usage examples. This may include using specific documentation formats like Javadoc for Java or Sphinx for Python.
 Coding Standards: Standards for writing code that promote best practices, reduce bugs, and improve code quality. This may include guidelines for error handling, code reuse, performance optimization, and security practices.

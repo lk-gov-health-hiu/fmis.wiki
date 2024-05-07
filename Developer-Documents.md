@@ -26,4 +26,6 @@ Developer Documents
 
 [Building tools in Java](https://github.com/lk-gov-health-hiu/fmis/wiki/Building-tools-in-Java)
 
+[Casing types](https://github.com/lk-gov-health-hiu/fmis/wiki/Casing-types)
+
 [Back](https://github.com/lk-gov-health-hiu/fmis/wiki)

@@ -22,4 +22,6 @@ Developer Documents
 
 [What is JSF](https://github.com/lk-gov-health-hiu/fmis/wiki/JSF-(Java-Server-Faces))
 
+[What is name space in Xhtml??](https://github.com/lk-gov-health-hiu/fmis/wiki/What-is-Name-Space-in-xhtml%3F%3F)
+
 [Back](https://github.com/lk-gov-health-hiu/fmis/wiki)

@@ -35,7 +35,7 @@ Developer Documents
 
 [What is Eclipse link  ](https://github.com/lk-gov-health-hiu/fmis/wiki/What-Is-Eclipce-Link)
 
-[JSF annotations ] ( )
+[JSF annotations ] (https://github.com/lk-gov-health-hiu/fmis/wiki/JSF-Annotations )
 
 
 [Back](https://github.com/lk-gov-health-hiu/fmis/wiki)

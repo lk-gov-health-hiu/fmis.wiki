@@ -1,4 +1,4 @@
- ## Session Scope: 
+ ## @Session Scope: 
 The @SessionScoped annotation is used in JavaServer Faces (JSF) applications to specify the scope of a managed bean. When a managed bean is annotated with @SessionScoped, it means that there will be one instance of that bean per user session.
 
 ## @Named:

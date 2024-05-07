@@ -24,4 +24,6 @@ Developer Documents
 
 [What is name space in Xhtml??](https://github.com/lk-gov-health-hiu/fmis/wiki/What-is-Name-Space-in-xhtml%3F%3F)
 
+[Building tools in Java](https://github.com/lk-gov-health-hiu/fmis/wiki/Building-tools-in-Java)
+
 [Back](https://github.com/lk-gov-health-hiu/fmis/wiki)

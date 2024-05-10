@@ -39,7 +39,7 @@ Developer Documents
 
 [Contexts-and-Dependency-Injection-(CDI)](https://github.com/lk-gov-health-hiu/fmis/wiki/Contexts-and-Dependency-Injection-(CDI))
 
-[ Conventions in software development:]()
+[ Conventions in software development:](https://github.com/lk-gov-health-hiu/fmis/wiki/Conventions-of-Software-development)
 
 [EJB in java & EJB Container:]()
 

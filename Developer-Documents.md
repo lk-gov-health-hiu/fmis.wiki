@@ -43,5 +43,13 @@ Developer Documents
 
 [EJB in java & EJB Container:]()
 
+[What is Runtime Polymorphism and Method Overriding](https://github.com/lk-gov-health-hiu/fmis/wiki/Runtime-Polymorphism-and-Method-Overriding)
+
+[What is Method Overriding](https://github.com/lk-gov-health-hiu/fmis/wiki/Method-Overriding)
+
+[What is Compile Time Polymorphism and Method Overloading](https://github.com/lk-gov-health-hiu/fmis/wiki/Compile-time-Polymorphism-and-Method-Overloading)
+
+[What is Method Overloading](https://github.com/lk-gov-health-hiu/fmis/wiki/Method-Overloading)
+
 
 [Back](https://github.com/lk-gov-health-hiu/fmis/wiki)

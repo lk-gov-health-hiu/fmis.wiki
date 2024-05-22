@@ -1,5 +1,3 @@
-## FMIS - Delete Fuel Requests User Manual
-
 ### Introduction
 
 This user manual provides detailed instructions on how to delete fuel requests in the Fuel Management Information System (FMIS). The new deletion process involves a two-step approval procedure to ensure proper oversight and accountability.

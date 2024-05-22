@@ -44,12 +44,3 @@ This user manual provides detailed instructions on how to delete fuel requests i
 - **Comments Required**: Both the institution administrator and the Ministry of Health system administrator must provide comments when submitting and approving deletion requests.
 - **Audit Trail**: All deletion requests and approvals are logged for audit purposes.
 
-### Contact Information
-
-For any issues or further assistance, please contact the FMIS support team:
-
-- **Email**: support@fmis.gov.lk
-- **Phone**: +94 11 1234567
-- **Office Hours**: Monday to Friday, 9:00 AM to 5:00 PM
-
-This manual ensures that all users follow the correct procedure for deleting fuel requests, maintaining the integrity and accountability of the FMIS.

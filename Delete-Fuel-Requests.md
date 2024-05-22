@@ -1,53 +1,55 @@
-## Delete Fuel Requests
+## FMIS - Delete Fuel Requests User Manual
 
-### Overview
+### Introduction
 
-The Fuel Management Information System (FMIS) recently introduced a new process for deleting fuel requests. This change was implemented following discussions with the External Resource Department, the Japanese government as the donor, and the Transport Branch DBG36. The new strategy requires a two-step approval process for deletion requests, ensuring greater control and accountability.
+This user manual provides detailed instructions on how to delete fuel requests in the Fuel Management Information System (FMIS). The new deletion process involves a two-step approval procedure to ensure proper oversight and accountability.
 
-### Previous Process
+### Steps to Delete a Fuel Request
 
-Previously, any system administrator could directly delete a fuel request without requiring any input from the user who made the request. This process lacked oversight and could potentially lead to unauthorized deletions.
+#### Step 1: Submit Deletion Request (Institution Administrator)
 
-### New Process
+1. **Log in as Institution Administrator**:
+   - Access the system using your credentials.
 
-The new deletion process involves the following steps:
+2. **Navigate to View Orders**:
+   - Go to the "View Orders" section under the "Order Management" menu.
 
-1. **User Submission of Deletion Request**: The hospital's system administrators must first submit a deletion request for a fuel request. This request is then sent to the Ministry of Health's system administrators for approval and final deletion.
+3. **Select the Request**:
+   - Locate the fuel request you wish to delete from the list of orders.
 
-2. **Logging and Creating Requests**:
-   - A transport branch user logs into the system to create a fuel request by providing details such as the date, vehicle number, driver, fuel station, and quantity of fuel.
-   - After submitting the request, the institution's system administrator can view it under the "View Order" section.
+4. **Generate Deletion Request**:
+   - Click the "Delete" button next to the request details.
+   - Provide a comment explaining the reason for deletion.
+   - Click the "Submit" button to send the deletion request to the Ministry of Health's system administrators.
 
-3. **Submitting Deletion Request**:
-   - The institution's system administrator views the request details and clicks the "Delete" button, which generates a deletion request.
-   - This request is sent to the Ministry of Health's system administrators for final approval.
-
-4. **Approval and Deletion by Ministry of Health**:
-   - The Ministry of Health's system administrator reviews the deletion request under the "Delete Requests to Attend" menu.
-   - After verifying the details, the administrator must provide a comment explaining the reason for deletion.
-   - Upon confirmation, the request is permanently deleted.
-
-### Demonstration
-
-#### Creating a Fuel Request
-
-1. **Log in as Transport Branch User**:
-   - Access the menu options to create a new fuel order.
-   - Enter the required details: date, vehicle number, driver, fuel station, quantity, odometer reading, and request number.
-   - Click the "Submit" button to create the digital fuel request.
-
-2. **Log in as Institution Administrator**:
-   - View the newly created request under "View Order".
-   - Click the "Delete" button to generate a deletion request, providing necessary comments.
-
-#### Approving and Deleting the Request
+#### Step 2: Approve and Delete Request (Ministry of Health System Administrator)
 
 1. **Log in as Ministry of Health System Administrator**:
-   - Navigate to the "Delete Requests to Attend" menu.
-   - Review the pending deletion requests.
-   - Provide a comment and confirm the deletion.
-   - The request is then permanently deleted from the system.
+   - Access the system using your credentials.
 
-### Conclusion
+2. **Navigate to Delete Requests to Attend**:
+   - Go to the "Delete Requests to Attend" section under the "Administration" menu.
 
-The new deletion process in FMIS ensures that fuel requests can only be deleted following a formal request and approval procedure. This enhances security and accountability by involving both the institution's and the Ministry of Health's system administrators in the process.
+3. **Review Pending Deletion Requests**:
+   - Review the list of pending deletion requests.
+   - Click on the request to view detailed information.
+
+4. **Approve and Delete Request**:
+   - Provide a comment explaining the reason for approval.
+   - Click the "Delete" button.
+   - Confirm the deletion when prompted by the warning message.
+
+### Important Notes
+
+- **Comments Required**: Both the institution administrator and the Ministry of Health system administrator must provide comments when submitting and approving deletion requests.
+- **Audit Trail**: All deletion requests and approvals are logged for audit purposes.
+
+### Contact Information
+
+For any issues or further assistance, please contact the FMIS support team:
+
+- **Email**: support@fmis.gov.lk
+- **Phone**: +94 11 1234567
+- **Office Hours**: Monday to Friday, 9:00 AM to 5:00 PM
+
+This manual ensures that all users follow the correct procedure for deleting fuel requests, maintaining the integrity and accountability of the FMIS.
